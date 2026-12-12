@@ -8,7 +8,7 @@ Entry for the [make.fun bounty](https://make.fun/bounty/u-quiet-lynx-81-4630-the
 
 ## The entry (76 characters)
 
-> Sorry I am late, my GPS took a shortcut through 2019 and I had to walk back.
+> I failed a parallel park in front of witnesses and circled the block until they dispersed.
 
 Why it fits the judge's brief:
 

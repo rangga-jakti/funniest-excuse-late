@@ -1,7 +1,7 @@
 """Write the funniest excuse for being late for the make.fun bounty.
 
 Deterministic, standard library only: no network, no files read, no clock.
-Writes exactly one line of 76 characters to <output>/entry.txt with no
+Writes exactly one line of 90 characters to <output>/entry.txt with no
 trailing newline.
 """
 
@@ -9,8 +9,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Sorry I am late, my GPS took a shortcut through 2019 and I had to "
-    "walk back."
+    "I failed a parallel park in front of witnesses and circled the block "
+    "until they dispersed."
 )
 
 # The sealed gate accepts 1 to 120 characters. Fail loudly here rather
